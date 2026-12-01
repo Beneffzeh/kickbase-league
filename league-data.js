@@ -451,7 +451,7 @@ qualificationMatchdays: [
         marco: 732,
         malik: 869,
         nikolaj: 1273,
-        ben: 1683,
+        ben: 1653,
         philipp: 1195,
         fabio: 1012
 
@@ -469,20 +469,20 @@ qualificationMatchdays: [
         tobsen: 838,
         enrico: 1024,
         bruno: 718,
-        nils: 1304,
-        sauer: 955,
-        marcel: 1013,
+        nils: 1319,
+        sauer: 946,
+        marcel: 1018,
         reichi: 1782,
         messe: 991,
 
-        schwartzer: 1163,
+        schwartzer: 1178,
         janis: 1553,
         heiko: 743,
         marco: 456,
-        malik: 1340,
+        malik: 1345,
         nikolaj: 776,
         ben: 1346,
-        philipp: 1182,
+        philipp: 1173,
         fabio: 453
 
     }
