@@ -547,7 +547,38 @@ qualificationMatchdays: [
 
     }
 
+},
+
+
+{
+    matchday: 13,
+
+    scores: {
+
+        tim: 482,
+        tobsen: 1325,
+        enrico: 1319,
+        bruno: 694,
+        nils: 1389,
+        sauer: 625,
+        marcel: 718,
+        reichi: 1872,
+        messe: 890,
+
+        schwartzer: 1640,
+        janis: 1130,
+        heiko: 388,
+        marco: 1099,
+        malik: 1054,
+        nikolaj: 754,
+        ben: 1268,
+        philipp: 326,
+        fabio: 879
+
+    }
+
 }
+
 
 
 
