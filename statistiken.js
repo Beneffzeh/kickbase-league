@@ -388,7 +388,7 @@ function renderSeasonRecords() {
 
             detail:
                 squadValueRecord.value > 0
-                    ? `Saison ${leagueData.season}`
+                    ? "Ende Qualifikation A"
                     : "Erster Rekord folgt",
 
             type:
@@ -415,7 +415,7 @@ function renderSeasonRecords() {
 
             detail:
                 largestTransferRecord.player
-                    ? `Spieler: ${largestTransferRecord.player}`
+                    ? `Spieler: ${largestTransferRecord.player}` 
                     : "Spieler: –",
 
             type:

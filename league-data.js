@@ -43,7 +43,7 @@ const leagueData = {
 
     season: "2026/27",
 
-    phase: "qualification",
+    phase: "main-round",
 
     /*
     Mögliche Phasen:
@@ -829,8 +829,14 @@ records: {
     },
 
     highestSquadValue: {
-        managerIds: [],
-        value: 0
+        managerId: "reichi",
+        value: 346000000
+    },
+
+    largestTransfer: {
+        managerId: "enrico",
+        value: 77100000,
+        player: "Harry Kane"
     },
 
     mostMatchdayWinsInSeason: {
@@ -839,7 +845,6 @@ records: {
     }
 
 },
-
 
 /*
 =========================================
