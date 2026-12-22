@@ -55,8 +55,6 @@ function startChampionsLeaguePage() {
 
     renderChampionsLeagueSeason();
 
-    renderChampionsLeaguePrediction();
-
     refreshChampionsLeagueIcons();
 
 }

@@ -85,8 +85,6 @@ renderNewsLeaguePanels();
 
     renderNewsFeed();
 
-    renderNewsPredictionUpdate();
-
     renderNewsCup();
 
     refreshNewsIcons();

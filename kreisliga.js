@@ -52,8 +52,6 @@ function startKreisligaPage() {
 
     renderKreisligaSeason();
 
-    renderKreisligaPrediction();
-
     refreshKreisligaIcons();
 
 }
